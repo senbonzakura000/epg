@@ -23,7 +23,7 @@ jobs:
         run: pip install requests
 
       - name: Run epg grabber
-        run: cd python epg-scraper.py
+        run: python epg-scraper.py
 
       - name: Commit and push changes
         run: |
